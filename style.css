@@ -12,6 +12,14 @@
 
 }
 
+header {
+    text-align:center;
+}
+
+header p {
+    font-size: large;
+}
+
 main, main h2{
  background-color:var(--text-box-color);
     padding: 2rem;
@@ -49,4 +57,25 @@ nav li a:hover{
     color: var(--text-color);
 
     
+}
+
+
+.footer {
+    position: sticky;
+    bottom: 0;
+}
+
+.footer-container{
+ background-color:var(--text-box-color);
+    padding: 2rem;
+    text-align:center;
+    color:var(--text-color);
+    border-radius: 10px;
+    margin-top: 2.5rem;
+    
+}
+
+.footer-container h3{
+    background-color:var(--text-box-color);
+    color:var(--tex-color);
 }
