@@ -1,0 +1,52 @@
+:root {
+--primary-bg-color: #E5D9F2;
+--secondary-bg-color: #F5EFFF;
+--text-box-color: #CDC1FF;
+--text-color: #05037C;
+}
+
+*{
+    background-color:var(--primary-bg-color
+    );
+    color:var(--text-color);
+
+}
+
+main, main h2{
+ background-color:var(--text-box-color);
+    padding: 2rem;
+    text-align:center;
+    color:var(--text-color);
+    border-radius: 10px;
+    margin-top: 2.5rem;
+}
+
+main p{
+    background-color:var(--text-box-color);
+    color:var(--text-color);
+}
+
+
+nav ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    width: 100%;    
+    background-color: white;
+
+}
+
+nav li a {
+    display:block;
+    color: var(--text-color);
+    padding: 8px 16px;
+    text-decoration: none;
+    background-color: white;
+}
+
+nav li a:hover{
+    background-color:var(--text-box-color);
+    color: var(--text-color);
+
+    
+}
