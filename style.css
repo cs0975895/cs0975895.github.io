@@ -59,23 +59,39 @@ nav li a:hover{
     
 }
 
-
-.footer {
-    position: sticky;
-    bottom: 0;
+footer h3 {
+    background-color: transparent;
+    color: var(--text-color);
+    opacity: 0.6;
+    position: fixed;
+    bottom: 1px;
+    left: 45%;
+    z-index: -1;
 }
 
-.footer-container{
- background-color:var(--text-box-color);
-    padding: 2rem;
-    text-align:center;
-    color:var(--text-color);
-    border-radius: 10px;
-    margin-top: 2.5rem;
-    
-}
 
-.footer-container h3{
-    background-color:var(--text-box-color);
-    color:var(--tex-color);
+@media screen and (min-width: 768px) {
+    nav ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+    }
+
+    nav ul li {
+        float: left;
+    }
+
+    nav ul li a {
+        display:block;
+        color: var(--text-color);
+        text-align: center;
+        padding: 14px 16px;
+        text-decoration: none;
+    }
+
+    nav ul li a:hover {
+        background-color: var(--text-box-color);
+        color: var(--text-color);
+    }
 }
