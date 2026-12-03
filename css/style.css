@@ -71,6 +71,21 @@ footer h3 {
 }
 
 
+.container {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    padding: 10px;
+    justify-content: center;
+}
+
+.container li, .container li a{
+    background-color: var(--text-box-color);
+    color: var(--text-color);
+    margin: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
 @media screen and (min-width: 768px) {
     nav ul {
         list-style-type: none;
@@ -96,4 +111,14 @@ footer h3 {
         color: var(--text-color);
     }
 
+    .container {
+        justify-content: left;
+    }
+    
+    .container li  {
+        width: 600px;
+        border: 1px solid var(--text-color);
+    }
+  
 }
+
