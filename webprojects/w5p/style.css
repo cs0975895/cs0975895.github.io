@@ -1,0 +1,124 @@
+/* Chris Senne 09/27/2026 */
+
+.cherry-bomb-one-regular {
+    font-family: "Cherry Bomb One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* Imported the Google Font "Cherry Bomb One" */
+
+:root {
+    --mint: #a0e6a4;
+    --pink: #e683e6;
+}
+/* Creates variables for the colors, which allow easy reusage of the color theme.
+I chose a pink and green that compliment each other in a playful way to fit the theming of a 
+happy ferret sanctuary */
+
+body {
+    background-color: var(--mint);
+}
+
+/*Changed background color of the entire page to a light green shade */
+
+.brand-color {
+    font-family: "Cherry Bomb One", system-ui;
+    font-weight: 600;
+    font-size: xx-large;
+    font-style: normal;
+    color: var(--pink);
+    background-color: var(--mint);
+}
+
+/* Establishes the style rules for the brand color, used in the header of each page */
+
+#listing-color {
+    font-family: "Cherry Bomb One", system-ui;
+    font-size: xx-large;
+    color: var(--mint);
+    background-color: var(--pink);
+
+}
+
+/* Establishes the style rules for the listing color, used in the main listings area */
+
+#home-page {
+    font-family: "Cherry Bomb One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    color: var(--pink);
+    background-color: var(--mint);
+    border: 15px solid var(--pink);
+    padding: 25px;
+    float: right;
+
+}
+
+/* Formats the image and description area of the home page into a bordered box, and formats the text within it */
+
+nav {
+    font-family: "Cherry Bomb One", system-ui;
+    font-weight: 400;
+    font-size: x-large;
+    color: var(--pink);
+    background-color: var(--mint);
+}
+
+/* Establishes the style rules for the navigation bar, excluding the hover effects */
+
+nav:hover {
+    background-color: var(--pink);
+    color: var(--mint);
+}
+
+/* Establishes the hover effects for the navigation bar */
+
+#ferret-listing {
+    font-family: "Cherry Bomb One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    color: var(--pink);
+    background-color: var(--mint);
+    width: 300px;
+    border: 15px solid var(--pink);
+    padding: 25px;
+    margin: 20px;
+}
+
+/* Establishes the style rules for the newborn ferret listing area */
+
+#adult-ferret-listing {
+    font-family: "Cherry Bomb One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    color: var(--pink);
+    background-color: var(--mint);
+    width: 300px;
+    border: 15px solid var(--pink);
+    padding: 25px;
+    margin: 20px;
+}
+
+/* Establishes the style rules for the adult ferret listing area */
+#breeder-ferret-listing {
+    font-family: "Cherry Bomb One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    color: var(--pink);
+    background-color: var(--mint);
+    width: 300px;
+    border: 15px solid var(--pink);
+    padding: 25px;
+    margin: 20px;
+}
+
+/* Establishes the style rules for the breeder ferret listing area */
+
+#home-img {
+    float: left;
+    margin: 25px;
+    display: block;
+}
+
+/*Floats all images to the left side of their container, allowing text to wrap around them */
