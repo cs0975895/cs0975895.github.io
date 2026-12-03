@@ -27,7 +27,7 @@ main, main h2{
     text-align:center;
     color:var(--text-color);
     border-radius: 10px;
-    margin-top: 2.5rem;
+    margin-top: 2rem;
 }
 
 main p{
@@ -81,8 +81,8 @@ footer h3 {
 .container li, .container li a{
     background-color: var(--text-box-color);
     color: var(--text-color);
-    margin: 10px;
-    padding: 20px;
+    margin: 7px;
+    padding: 1rem;
     text-align: center;
 }
 
@@ -113,11 +113,13 @@ footer h3 {
 
     .container {
         justify-content: left;
+        margin-top: 2rem;
     }
     
     .container li  {
         width: 600px;
         border: 1px solid var(--text-color);
+
     }
   
 }
